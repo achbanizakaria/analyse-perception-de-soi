@@ -1,0 +1,30 @@
+question,module,notebook,livrable_attendu,etat
+Q1,preprocessing.py,01_preprocessing,Table des inversions et justifications,prévu
+Q2,descriptive.py,02_descriptive_analysis,Distributions des 17 items et des 5 variables sociodémographiques,prévu
+Q3,descriptive.py,02_descriptive_analysis,Corrélations et examen des items peu informatifs,prévu
+Q4,descriptive.py,02_descriptive_analysis,Cohérence interne des groupes théoriques si connus,prévu
+Q5,preprocessing.py,03_pca,Tableau des items standardisés,prévu
+Q6,pca.py,03_pca,Matrice de corrélation et KMO global et individuels,prévu
+Q7,pca.py,03_pca,Valeurs propres et courbe en coude,prévu
+Q8,pca.py,03_pca,Choix argumenté du nombre de composantes,prévu
+Q9,pca.py,03_pca,Charges initiales,prévu
+Q10,pca.py,03_pca,Rotation Varimax,prévu
+Q11,pca.py,03_pca,Comparaison des charges,prévu
+Q12,pca.py,03_pca,Regroupements au seuil de charge absolue de 0.40,prévu
+Q13,pca.py,03_pca,Charges croisées,prévu
+Q14,pca.py,03_pca,Contributions et cos²,prévu
+Q15,visualization.py,03_pca,Cercle des corrélations et carte des individus,prévu
+Q16,pca.py,03_pca,Interprétation et validation des dimensions,prévu
+Q17,statistical_tests.py,04_statistical_tests,Descriptifs par sexe et boxplots et test de Welch avec d de Cohen,prévu
+Q18,ca.py,05_correspondence_analysis,Tableaux observés et attendus et conditions du khi-deux,prévu
+Q19,ca.py,05_correspondence_analysis,Écarts à l’indépendance et résidus,prévu
+Q20,ca.py,05_correspondence_analysis,Profils et masses,prévu
+Q21,ca.py,05_correspondence_analysis,Valeurs propres et inertie et cartes des deux AFC,prévu
+Q22,ca.py,05_correspondence_analysis,Coordonnées et contributions et cos² des modalités,prévu
+Q23,ca.py,05_correspondence_analysis,Associations vérifiées avec les profils et les résidus standardisés,prévu
+Q24,mca.py,06_multiple_correspondence_analysis,Tableau disjonctif contrôlé,prévu
+Q25,mca.py,06_multiple_correspondence_analysis,Tableau de Burt,prévu
+Q26,mca.py,06_multiple_correspondence_analysis,ACM et courbe des valeurs propres,prévu
+Q27,mca.py,06_multiple_correspondence_analysis,Choix des axes,prévu
+Q28,visualization.py,06_multiple_correspondence_analysis,Cartes des individus et modalités avec variables supplémentaires,prévu
+Q29,mca.py,06_multiple_correspondence_analysis,Interprétation des axes et examen des profils observés,prévu
