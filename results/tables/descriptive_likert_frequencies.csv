@@ -1,0 +1,86 @@
+﻿variable,code,label,count,valid_n,missing_n,percent
+JCS,1,Jamais,2,40,0,5.0
+JCS,2,Ne s'applique pas souvent,7,40,0,17.5
+JCS,3,Ne s'Applique pas applique parfois d'autres temps,4,40,0,10.0
+JCS,4,souvent,17,40,0,42.5
+JCS,5,toujours,10,40,0,25.0
+JAL,1,Jamais,1,40,0,2.5
+JAL,2,Ne s'applique pas souvent,4,40,0,10.0
+JAL,3,Ne s'Applique pas applique parfois d'autres temps,19,40,0,47.5
+JAL,4,souvent,8,40,0,20.0
+JAL,5,toujours,8,40,0,20.0
+JSU,1,Jamais,6,40,0,15.0
+JSU,2,Ne s'applique pas souvent,6,40,0,15.0
+JSU,3,Ne s'Applique pas applique parfois d'autres temps,19,40,0,47.5
+JSU,4,souvent,7,40,0,17.5
+JSU,5,toujours,2,40,0,5.0
+JSA,1,Jamais,5,40,0,12.5
+JSA,2,Ne s'applique pas souvent,4,40,0,10.0
+JSA,3,Ne s'Applique pas applique parfois d'autres temps,10,40,0,25.0
+JSA,4,souvent,11,40,0,27.5
+JSA,5,toujours,10,40,0,25.0
+JMC,1,Jamais,3,40,0,7.5
+JMC,2,Ne s'applique pas souvent,1,40,0,2.5
+JMC,3,Ne s'Applique pas applique parfois d'autres temps,5,40,0,12.5
+JMC,4,souvent,7,40,0,17.5
+JMC,5,toujours,24,40,0,60.0
+JSM,1,Jamais,7,40,0,17.5
+JSM,2,Ne s'applique pas souvent,12,40,0,30.0
+JSM,3,Ne s'Applique pas applique parfois d'autres temps,8,40,0,20.0
+JSM,4,souvent,8,40,0,20.0
+JSM,5,toujours,5,40,0,12.5
+NSN,1,Jamais,2,40,0,5.0
+NSN,2,Ne s'applique pas souvent,3,40,0,7.5
+NSN,3,Ne s'Applique pas applique parfois d'autres temps,8,40,0,20.0
+NSN,4,souvent,12,40,0,30.0
+NSN,5,toujours,15,40,0,37.5
+NSG,1,Jamais,6,40,0,15.0
+NSG,2,Ne s'applique pas souvent,3,40,0,7.5
+NSG,3,Ne s'Applique pas applique parfois d'autres temps,4,40,0,10.0
+NSG,4,souvent,9,40,0,22.5
+NSG,5,toujours,18,40,0,45.0
+JAM,1,Jamais,6,40,0,15.0
+JAM,2,Ne s'applique pas souvent,11,40,0,27.5
+JAM,3,Ne s'Applique pas applique parfois d'autres temps,7,40,0,17.5
+JAM,4,souvent,7,40,0,17.5
+JAM,5,toujours,9,40,0,22.5
+VCP,1,Jamais,18,40,0,45.0
+VCP,2,Ne s'applique pas souvent,2,40,0,5.0
+VCP,3,Ne s'Applique pas applique parfois d'autres temps,5,40,0,12.5
+VCP,4,souvent,8,40,0,20.0
+VCP,5,toujours,7,40,0,17.5
+JDS,1,Jamais,5,40,0,12.5
+JDS,2,Ne s'applique pas souvent,6,40,0,15.0
+JDS,3,Ne s'Applique pas applique parfois d'autres temps,7,40,0,17.5
+JDS,4,souvent,8,40,0,20.0
+JDS,5,toujours,14,40,0,35.0
+JMS,1,Jamais,4,40,0,10.0
+JMS,2,Ne s'applique pas souvent,7,40,0,17.5
+JMS,3,Ne s'Applique pas applique parfois d'autres temps,17,40,0,42.5
+JMS,4,souvent,8,40,0,20.0
+JMS,5,toujours,4,40,0,10.0
+JBS,1,Jamais,10,40,0,25.0
+JBS,2,Ne s'applique pas souvent,10,40,0,25.0
+JBS,3,Ne s'Applique pas applique parfois d'autres temps,8,40,0,20.0
+JBS,4,souvent,10,40,0,25.0
+JBS,5,toujours,2,40,0,5.0
+JAP,1,Jamais,3,40,0,7.5
+JAP,2,Ne s'applique pas souvent,2,40,0,5.0
+JAP,3,Ne s'Applique pas applique parfois d'autres temps,11,40,0,27.5
+JAP,4,souvent,14,40,0,35.0
+JAP,5,toujours,10,40,0,25.0
+ASI,1,Jamais,5,40,0,12.5
+ASI,2,Ne s'applique pas souvent,4,40,0,10.0
+ASI,3,Ne s'Applique pas applique parfois d'autres temps,11,40,0,27.5
+ASI,4,souvent,10,40,0,25.0
+ASI,5,toujours,10,40,0,25.0
+SCB,1,Jamais,1,40,0,2.5
+SCB,2,Ne s'applique pas souvent,9,40,0,22.5
+SCB,3,Ne s'Applique pas applique parfois d'autres temps,13,40,0,32.5
+SCB,4,souvent,9,40,0,22.5
+SCB,5,toujours,8,40,0,20.0
+JDP,1,Jamais,11,40,0,27.5
+JDP,2,Ne s'applique pas souvent,5,40,0,12.5
+JDP,3,Ne s'Applique pas applique parfois d'autres temps,10,40,0,25.0
+JDP,4,souvent,9,40,0,22.5
+JDP,5,toujours,5,40,0,12.5

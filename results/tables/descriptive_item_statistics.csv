@@ -1,0 +1,18 @@
+﻿variable,question,count,mean,std,min,25%,50%,75%,max,often_always_percent
+JCS,j ai un corp sain,40.0,3.65,1.1886212655091246,1.0,3.0,4.0,4.25,5.0,67.5
+JAL,J'aime avoir l'air belle et élégante à tout moment,40.0,3.45,1.0114726506816303,1.0,3.0,3.0,4.0,5.0,40.0
+JSU,Je suis une personne séduisante(attractive),40.0,2.825,1.0594507527185477,1.0,2.0,3.0,3.0,5.0,22.5
+JSA,Je suis accable par les maux et les douleurs,40.0,3.425,1.3182642044827406,1.0,3.0,4.0,4.25,5.0,52.5
+JMC,je me considere sentimental,40.0,4.2,1.2236976331741014,1.0,4.0,5.0,5.0,5.0,77.5
+JSM,je suis malade,40.0,2.8,1.304823398994708,1.0,2.0,3.0,4.0,5.0,32.5
+NSN,Je ne suis ni obèse ni mince,40.0,3.875,1.1588566425355287,1.0,3.0,4.0,5.0,5.0,67.5
+NSG,Je ne suis ni de grande ni de petite taille,40.0,3.75,1.4806443503784736,1.0,3.0,4.0,5.0,5.0,67.5
+JAM,J'aime mon aspect  telle qu'il est,40.0,3.05,1.4133067244713362,1.0,2.0,3.0,4.0,5.0,40.0
+VCP,Je voudrais changer quelques parties de mon corps,40.0,2.6,1.6298497649815018,1.0,1.0,2.5,4.0,5.0,37.5
+JDS,je dois être plus séduisante,40.0,3.5,1.4322297480788657,1.0,2.0,4.0,5.0,5.0,55.0
+JMS,Je m'occupe bien de ma sante physique,40.0,3.025,1.0974913118048724,1.0,2.0,3.0,4.0,5.0,30.0
+JBS,Je me sens que je suis bien la plupart du temps,40.0,2.6,1.2567765033955638,1.0,1.75,2.5,4.0,5.0,30.0
+JAP,J'essaye de preter plus d’attention a mon aspect,40.0,3.65,1.144664322085916,1.0,3.0,4.0,4.25,5.0,60.0
+ASI,mes activites sportifs sont insuffisante,40.0,3.4,1.3165611772087666,1.0,3.0,3.5,4.25,5.0,50.0
+SCB,souvent je me comporte comme un debutant,40.0,3.35,1.1220402662000857,1.0,2.75,3.0,4.0,5.0,42.5
+JDP,je dors tres peu,40.0,2.8,1.3996336517011723,1.0,1.0,3.0,4.0,5.0,35.0

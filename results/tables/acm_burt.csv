@@ -1,0 +1,7 @@
+﻿modality,D1_level__Faible,D1_level__Moyen,D1_level__Élevé,D2_level__Faible,D2_level__Moyen,D2_level__Élevé
+D1_level__Faible,15,0,0,2,8,5
+D1_level__Moyen,0,17,0,1,8,8
+D1_level__Élevé,0,0,8,0,6,2
+D2_level__Faible,2,1,0,3,0,0
+D2_level__Moyen,8,8,6,0,22,0
+D2_level__Élevé,5,8,2,0,0,15

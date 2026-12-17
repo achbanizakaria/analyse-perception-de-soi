@@ -1,0 +1,19 @@
+﻿variable,code,label,count,valid_n,missing_n,percent
+SEX,1,Féminin,26,40,0,65.0
+SEX,2,Masculin,14,40,0,35.0
+Tr_Age,1,"[19,30[",16,40,0,40.0
+Tr_Age,2,"[30,35[",9,40,0,22.5
+Tr_Age,3,"[35,40[",7,40,0,17.5
+Tr_Age,4,"[40,45[",2,40,0,5.0
+Tr_Age,5,"[45,50[",2,40,0,5.0
+Tr_Age,6,50 ans et plus,4,40,0,10.0
+Stsoc,1,Célibataire,27,40,0,67.5
+Stsoc,2,Marié,10,40,0,25.0
+Stsoc,3,Divorcé,3,40,0,7.5
+Stsoc,4,Veuf,0,40,0,0.0
+Cat_Nsco,1,Niveau bac et moins,4,40,0,10.0
+Cat_Nsco,2,"Bac+2,Bac+3 et Bac+4",30,40,0,75.0
+Cat_Nsco,3,Bac+5 et plus,6,40,0,15.0
+Cat_fct,1,Technicien,7,40,0,17.5
+Cat_fct,2,Cadre moyen,28,40,0,70.0
+Cat_fct,3,Cadre supérieur,5,40,0,12.5

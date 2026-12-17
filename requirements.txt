@@ -10,4 +10,3 @@ prince==0.24.0
 openpyxl==3.1.5
 notebook==7.6.6
 ipykernel==7.4.0
-pytest==9.2.0

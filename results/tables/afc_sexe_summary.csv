@@ -1,0 +1,2 @@
+﻿dimension,n,chi2,df,min_expected,cells_below_5,active_cells,asymptotic_ok,p_method,p_value,resamples,total_inertia,max_axes,axes,excluded_pairs
+D2_level,40,1.7982017982017984,2,1.0499999999999998,2,6,False,monte_carlo,0.54783,99999,0.044955044955044945,1,1,0
